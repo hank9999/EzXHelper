@@ -15,3 +15,4 @@
 local.properties
 /.idea/
 /mavenpush.properties
+/xposed-api-101/build/
