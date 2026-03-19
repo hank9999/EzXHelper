@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         minSdk = 26
-        consumerProguardFiles("api/api/proguard-rules.pro")
+        consumerProguardFiles("consumer-rules.pro")
     }
 
     compileOptions {
