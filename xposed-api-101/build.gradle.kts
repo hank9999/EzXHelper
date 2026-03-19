@@ -44,4 +44,6 @@ dependencies {
     compileOnly(project(":libxposed:api"))
     implementation(project(":core"))
     implementation(libs.androidx.annotation)
+    testImplementation(project(":libxposed:api"))
+    testImplementation(libs.junit)
 }
